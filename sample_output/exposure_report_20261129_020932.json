@@ -1,0 +1,60 @@
+{
+  "summary": {
+    "total": 4,
+    "OPEN": 3,
+    "CLOSED": 1,
+    "FILTERED": 0,
+    "ERROR": 0,
+    "highest_risk": "MEDIUM"
+  },
+  "results": [
+    {
+      "target": "127.0.0.1",
+      "port": 18080,
+      "state": "OPEN",
+      "risk": "MEDIUM",
+      "service": "http",
+      "banner": "",
+      "http_status": "200 OK",
+      "content_type": "text/plain",
+      "detail": "connection accepted",
+      "meaning": "Web service over plain HTTP (not encrypted). Check what it shows and who can reach it."
+    },
+    {
+      "target": "127.0.0.1",
+      "port": 19090,
+      "state": "OPEN",
+      "risk": "LOW",
+      "service": "banner",
+      "banner": "COMP H2702 Banner Service v1.0",
+      "http_status": "",
+      "content_type": "",
+      "detail": "connection accepted",
+      "meaning": "Service shows a banner. Version details help attackers identify it. Check it is expected."
+    },
+    {
+      "target": "127.0.0.1",
+      "port": 20001,
+      "state": "OPEN",
+      "risk": "LOW",
+      "service": "banner",
+      "banner": "COMP H2702 Generic TCP Service",
+      "http_status": "",
+      "content_type": "",
+      "detail": "connection accepted",
+      "meaning": "Service shows a banner. Version details help attackers identify it. Check it is expected."
+    },
+    {
+      "target": "127.0.0.1",
+      "port": 20002,
+      "state": "CLOSED",
+      "risk": "INFO",
+      "service": "",
+      "banner": "",
+      "http_status": "",
+      "content_type": "",
+      "detail": "connection refused (nothing is listening)",
+      "meaning": "Nothing is listening, so there is no exposure on this port."
+    }
+  ]
+}

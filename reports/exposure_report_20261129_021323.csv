@@ -1,0 +1,5 @@
+target,port,state,risk,service,banner,http_status,content_type,detail,meaning
+127.0.0.1,18080,OPEN,MEDIUM,http,,200 OK,text/plain,connection accepted,Web service over plain HTTP (not encrypted). Check what it shows and who can reach it.
+127.0.0.1,19090,OPEN,LOW,banner,COMP H2702 Banner Service v1.0,,,connection accepted,Service shows a banner. Version details help attackers identify it. Check it is expected.
+127.0.0.1,20001,OPEN,LOW,banner,COMP H2702 Generic TCP Service,,,connection accepted,Service shows a banner. Version details help attackers identify it. Check it is expected.
+127.0.0.1,20002,CLOSED,INFO,,,,,connection refused (nothing is listening),"Nothing is listening, so there is no exposure on this port."

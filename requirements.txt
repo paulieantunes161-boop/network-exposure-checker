@@ -1,0 +1,1 @@
+# No third-party packages are required (standard library only, Python 3.8+)

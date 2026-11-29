@@ -1,0 +1,44 @@
+======================================================================
+LOCAL NETWORK EXPOSURE REPORT
+======================================================================
+Generated: 2026-11-29 02:13:20
+Scope:     localhost only (127.0.0.1)
+
+SUMMARY
+----------------------------------------------------------------------
+Ports checked : 4
+OPEN          : 3
+CLOSED        : 1
+Highest risk  : MEDIUM
+
+PORT DETAILS (highest risk first)
+----------------------------------------------------------------------
+127.0.0.1:18080  OPEN  (risk: MEDIUM)
+    detail  : connection accepted
+    service : http
+    http    : 200 OK | text/plain
+    meaning : Web service over plain HTTP (not encrypted). Check what it shows and who can reach it.
+
+127.0.0.1:19090  OPEN  (risk: LOW)
+    detail  : connection accepted
+    service : banner
+    banner  : COMP H2702 Banner Service v1.0
+    meaning : Service shows a banner. Version details help attackers identify it. Check it is expected.
+
+127.0.0.1:20001  OPEN  (risk: LOW)
+    detail  : connection accepted
+    service : banner
+    banner  : COMP H2702 Generic TCP Service
+    meaning : Service shows a banner. Version details help attackers identify it. Check it is expected.
+
+127.0.0.1:20002  CLOSED  (risk: INFO)
+    detail  : connection refused (nothing is listening)
+    meaning : Nothing is listening, so there is no exposure on this port.
+
+HOW TO READ THIS REPORT
+----------------------------------------------------------------------
+OPEN means a program is accepting connections on that port. This is
+exposure, not automatically a vulnerability. It matters when the service
+is unexpected, out of date, has no login, or can be reached by people who
+should not reach it. CLOSED means the connection was refused, so nothing
+is listening on that port right now.
